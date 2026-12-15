@@ -1,0 +1,24 @@
+ai-tools:
+  label: AI 工具
+  permalink: /ai-tools
+  description: AI 工具實測與對照
+
+workflow:
+  label: 工作流
+  permalink: /workflow
+  description: 多個工具串起來完成一件事
+
+automation:
+  label: 自動化
+  permalink: /automation
+  description: 不寫程式也能做的自動化
+
+comparison:
+  label: 對照表
+  permalink: /comparison
+  description: 同類工具放在一起比
+
+beginner:
+  label: 新手入門
+  permalink: /beginner
+  description: 第一次用也看得懂
